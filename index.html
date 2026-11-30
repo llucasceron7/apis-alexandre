@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Disney - Consuming API</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>✨ Quem é esse Personagem?</h1>
+      <div class="placar">
+        <span>Pontos: <strong id="pontos">0</strong></span>
+        <span>Sequência: <strong id="sequencia">0</strong> 🔥</span>
+      </div>
+    </header>
+
+    <section id="tela-jogo" class="card">
+      <div id="status" class="status">Carregando personagens da API...</div>
+
+      <div id="conteudo-quiz" class="escondido">
+        <div class="imagem-wrapper">
+          <img id="personagem-img" src="" alt="Personagem misterioso" />
+        </div>
+
+        <p id="dica" class="dica"></p>
+
+        <div id="opcoes" class="opcoes"></div>
+
+        <p id="feedback" class="feedback"></p>
+
+        <button id="btn-proximo" class="btn-proximo escondido">
+          Próximo Personagem ➔
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
